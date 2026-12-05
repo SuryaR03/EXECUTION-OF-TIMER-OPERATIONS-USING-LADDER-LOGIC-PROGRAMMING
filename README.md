@@ -1,10 +1,10 @@
 # EXECUTION-OF-TIMER-OPERATIONS-USING-LADDER-LOGIC-PROGRAMMING
 
 
- #### NAME :
- #### REGISTER NUMBER :
- #### DEPARTMENT 
- #### YEAR 
+ #### NAME : SURYA R
+ #### REGISTER NUMBER : 212223110056
+ #### DEPARTMENT: CSE-IOT
+ #### YEAR : IV
 
  
 # Aim:
@@ -82,18 +82,17 @@ Retentive Timer: The output should turn on after the accumulated time reaches th
 
 # Simulation Screenshots 
 
+<img width="1341" height="556" alt="image" src="https://github.com/user-attachments/assets/1b361ef3-1c31-4b62-a3c2-42a4131dfb22" />
+
+<img width="1262" height="377" alt="image" src="https://github.com/user-attachments/assets/eb0ffbb2-4301-4544-bdd6-ba66b3d1d4b5" />
+
+<img width="1032" height="496" alt="image" src="https://github.com/user-attachments/assets/22560d84-7266-46c6-92dd-50dfd4b0763d" />
 
 
+<img width="1176" height="530" alt="image" src="https://github.com/user-attachments/assets/1658634e-cb78-46b3-9f59-304ad7818ba5" />
 
 
-
-
-
-
-
-
-
-
+<img width="1287" height="573" alt="image" src="https://github.com/user-attachments/assets/2482e4b7-e3b4-4d18-9ce4-33e37912bb5f" />
 
 
 # Results:
